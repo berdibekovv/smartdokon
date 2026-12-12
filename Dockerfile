@@ -15,7 +15,7 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 COPY . /app
 COPY --from=assets /app/public/build /app/public/build
 
-RUN mkdir -p storage/framework/{sessions,views,cache,testing} storage/logs bootstrap/cache && chmod -R ug+rwx storage bootstrap/cache
+RUN mkdir -p storage/framework/sessions storage/framework/views storage/framework/cache storage/framework/testing storage/logs bootstrap/cache && chmod -R ug+rwx storage bootstrap/cache
 RUN composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
 
 EXPOSE 8000
