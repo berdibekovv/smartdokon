@@ -1,1 +1,4 @@
-<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmartDo‘kon Dashboard</title></head><body style="margin:0;font-family:Arial;background:#071426;color:white"><main style="max-width:900px;margin:auto;padding:30px"><h1>SmartDo‘kon</h1><p>Dashboard ishga tushdi.</p><form method="POST" action="{{ route('logout') }}">@csrf<button>Chiqish</button></form></main></body></html>
+@extends('layouts.app')
+@section('title','Bosh sahifa')
+@section('page','Bosh sahifa')
+@section('content')<div class="card p-4"><h4>Bosh sahifa</h4><p>Bu bo‘lim tayyor.</p></div>@endsection
